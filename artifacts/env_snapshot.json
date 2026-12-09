@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-12-10T10:42:59.202330+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.0",
+  "pymupdf": "2.1",
+  "reportlab": "5.0.0",
+  "ollama_version": "ollama version is 0.40.18",
+  "gpu_nvidia_smi": "GeForce GTX 1650 Ti with Max-Q Design, 4096 MiB, 462.30",
+  "vram_idle_baseline_mib": 256
+}

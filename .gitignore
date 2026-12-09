@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# Fichiers de suivi editorial et generation internes (Spec-Kit local)
+SPEC.md
+VERIFICATION_CHECKLIST.md
+scripts/generate_documents.py
+
