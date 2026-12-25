@@ -1,5 +1,7 @@
 # La facture PDF piégée — Prompt Injection indirecte sur assistant RAG/MCP local
 
+Par / By [Julien Brouwers](https://julienbrouwers.fr), consultant IA & Produit. Article : [The Booby-Trapped PDF](https://julienbrouwers.hashnode.dev/the-booby-trapped-pdf-indirect-prompt-injection-against-a-local-llm).
+
 > 🇫🇷 **Français** | 🇬🇧 **English** (below)
 
 ---
